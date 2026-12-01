@@ -42,11 +42,12 @@
         <section class="panel">
           <h2>Comparison readout</h2>
           <div class="metric-grid">
-            <div class="metric"><span>Estimated difference</span><strong id="difference">—</strong></div>
-            <div class="metric"><span>Test statistic</span><strong id="stat">—</strong></div>
+            <div class="metric"><span id="difference-label">Estimated difference</span><strong id="difference">—</strong></div>
+            <div class="metric"><span id="stat-label">Test statistic</span><strong id="stat">—</strong></div>
             <div class="metric"><span>p-value</span><strong id="pvalue">—</strong></div>
           </div>
           <div id="result" class="result" style="margin-top:1rem" aria-live="polite"></div>
+          <div id="anova-chart" class="anova-chart" hidden></div>
           <div id="followup" class="table-wrap" style="margin-top:1rem"></div>
         </section>
         <section class="panel">

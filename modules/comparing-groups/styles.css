@@ -239,3 +239,36 @@ th { color: var(--navy); background: #edf2f2; }
   .grid { display: block; }
   .grid > * + * { margin-top: 1rem; }
 }
+.anova-editor { margin-top: 1rem; min-width: 0; }
+.anova-editor h3, .anova-chart h3 { margin: 0 0 .45rem; }
+.anova-editor .hint, .anova-chart .hint { line-height: 1.45; margin: .35rem 0 .75rem; }
+.anova-scroll {
+  border: 1px solid var(--line); border-radius: .65rem; max-height: 23rem; overflow: auto;
+}
+.anova-data-table { min-width: 0; table-layout: auto; }
+.anova-data-table th, .anova-data-table td { padding: .32rem; text-align: left; }
+.anova-data-table thead th { position: sticky; top: 0; z-index: 1; }
+.anova-data-table tbody th { font-variant-numeric: tabular-nums; background: #edf2f2; }
+.anova-data-table input { width: 100%; min-width: 4.25rem; min-height: 2.1rem; padding: .35rem .4rem; font-size: .86rem; }
+.anova-data-table thead input { min-width: 5.15rem; font-weight: 700; }
+.anova-controls { margin: .6rem 0; }
+.anova-controls button { padding: .4rem .65rem; font-size: .85rem; }
+.anova-import { border-top: 1px solid var(--line); margin-top: .85rem; padding-top: .85rem; }
+.anova-import label { font-weight: 700; }
+.anova-import input { max-width: 100%; min-width: 0; }
+#anova-import-status:empty { display: none; }
+.anova-chart { margin-top: 1rem; }
+.anova-dotplot { border: 1px solid var(--line); border-radius: .75rem; background: white; padding: .65rem .8rem; }
+.anova-plot-row + .anova-plot-row { border-top: 1px solid var(--line); padding-top: .45rem; }
+.anova-plot-label { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .25rem .8rem; overflow-wrap: anywhere; }
+.anova-plot-label span, .anova-plot-scale { color: var(--muted); font-size: .79rem; }
+.anova-plot-row svg { display: block; width: 100%; height: 3rem; margin: .1rem 0; overflow: visible; }
+.anova-axis-line { stroke: #bdcbd0; fill: none; }
+.anova-plot-row circle { fill: var(--teal); fill-opacity: .7; }
+.anova-mean { stroke: var(--orange); stroke-width: 2; vector-effect: non-scaling-stroke; }
+.anova-plot-scale { display: flex; justify-content: space-between; align-items: baseline; gap: .4rem; border-top: 1px solid var(--line); padding-top: .35rem; }
+#followup th[scope="row"] { background: transparent; overflow-wrap: anywhere; }
+@media print {
+  .anova-import { display: none; }
+  .anova-scroll { max-height: none; }
+}
